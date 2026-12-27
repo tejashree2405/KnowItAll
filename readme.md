@@ -62,9 +62,10 @@ KnowItAll/
 ## Evaluation Summary (Warm-Run, 25 Manually Graded Questions)
 Fixed configuration: qwen3:1.7b, BM25, overlap=80 words, top_k=3, temperature=0.1, threshold=4.0, 1 warm-up call before timing.
 
-Variant              | Mode     | Accuracy (%) | Strict Accuracy (%) | Partial (0.5) | Citation Accuracy (%) | Hallucination Rate (%) | Avg Response Time (s) | Peak Ollama RSS (MB)
-baseline_500_words   | warm-run | 58.0         | 48.0                | 5             | 45.0                  | 28.0                   | 36.35                 | 1612.14
-variant_350_words    | warm-run | 56.0         | 44.0                | 6             | 35.0                  | 28.0                   | 20.98                 | 1637.05
+| Variant | Mode | Accuracy (%) | Strict Accuracy (%) | Partial (0.5) | Citation Accuracy (%) | Hallucination Rate (%) | Avg Response Time (s) | Peak Ollama RSS (MB) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| baseline_500_words | warm-run | 58.0 | 48.0 | 5 | 45.0 | 28.0 | 36.35 | 1612.14 |
+| variant_350_words | warm-run | 56.0 | 44.0 | 6 | 35.0 | 28.0 | 20.98 | 1637.05 |
 
 Reducing chunk size from 500 to 350 words cut average response time by ~42% (36.35s to 20.98s) at nearly the same RAM footprint, while slightly lowering overall accuracy and citation accuracy because smaller chunks split multi-line course and table context.
 
