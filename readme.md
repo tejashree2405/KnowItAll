@@ -11,6 +11,9 @@ The initial assignment specification suggested llama.cpp; this implementation us
 - UI: Streamlit
 - Benchmarking & Evaluation: pandas, psutil, requests
 
+## Repository Structure
+
+```text
 KnowItAll/
 ├── README.md
 ├── app.py
