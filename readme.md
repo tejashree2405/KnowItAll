@@ -31,7 +31,7 @@ KnowItAll/
     ├── variant_350_results.csv
     ├── variant_350_results_graded.csv
     └── comparison.csv
-
+```
 
 ## Run Locally in Under 10 Minutes (Windows PowerShell)
 
