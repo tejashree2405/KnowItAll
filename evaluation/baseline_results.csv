@@ -1,0 +1,137 @@
+question_id,category,question,expected_answer,expected_pdf_page,expected_key_facts,actual_answer,retrieved_pages,correctness,citation_correctness,hallucination,response_time_seconds,peak_ollama_rss_mb_so_far,notes,run_peak_ollama_rss_mb
+E01,easy,What is the total number of credits proposed for the four-year B.Tech/B.E. in Robotics and Artificial Intelligence Engineering?,160 credits.,13,160 credits,"The total number of credits proposed for the four-year B.Tech/B.E. in Robotics and Artificial Intelligence Engineering is 160, as stated in [Source 1 | PDF Page 13].",13;14;79,,,,27.89,1423.11,top_bm25=53.13; warm-run; model=qwen3:1.7b,1612.14
+E02,easy,"How many credits are given for 1 hour of Lecture, 1 hour of Tutorial and 2 hours of Practical per week?","1 hour of Lecture = 1 credit, 1 hour of Tutorial = 1 credit, and 2 hours of Practical = 1 credit.",13,L 1 hour = 1 credit;T 1 hour = 1 credit;P 2 hours = 1 credit,"Based on the provided document passages, the credit structure for a typical UG program in Robotics and Artificial Intelligence Engineering is as follows:
+
+- 1 Credit for 1 Hour of Lecture (L) per week  
+- 1 Credit for 1 Hour of Tutorial (T) per week  
+- 1 Credit for 2 Hours of Practical (P) per week  
+
+This information is available in the document under [Source 1 | PDF Page 13].",13;74;77,,,,29.25,1423.19,top_bm25=38.44; warm-run; model=qwen3:1.7b,1612.14
+E03,easy,"What is the course title of PCC RAI-303, in which semester is it offered, and how many credits does it carry?","Fundamentals of Robotics & AI, offered in Semester III, 3 credits.",26,Fundamentals of Robotics & AI;Semester III;3 credits,"The course title of PCC RAI-303 is not mentioned in the provided document passages. Therefore, this information is not available in the provided curriculum.",21;79;223,,,,26.53,1423.19,top_bm25=29.36; warm-run; model=qwen3:1.7b,1612.14
+E04,easy,"In which semester is Machine Learning (PCC RAI-401) offered, and what are its L-T-P hours and credits?","Semester IV, L-T-P 1-0-2, 2 credits.",26;110,Semester IV;1-0-2;2 credits,"Machine Learning (PCC RAI-401) is offered in **Semester-IV**, as indicated in [Source 2 | PDF Page 26]. Its L-T-P hours are **1-0-2** and its credits are **2**.",14;26;27,,,,34.42,1423.19,top_bm25=34.09; warm-run; model=qwen3:1.7b,1612.14
+E05,easy,What are the total credits for Semester I and Semester II?,Semester I has 20 credits and Semester II has 20 credits.,25,Semester I = 20;Semester II = 20,"Based on the provided document passages, the total credits for Semester I and Semester II are as follows:
+
+- **Semester I**: The total credits are 9 (as listed in [Source 1 | PDF Page 14]).
+- **Semester II**: The total credits are 18 (as listed in [Source 2 | PDF Page 15]).
+
+Thus, the total credits for Semester I and Semester II are 9 and 18, respectively.",14;15;223,,,,30.59,1423.19,top_bm25=20.39; warm-run; model=qwen3:1.7b,1612.14
+E06,easy,"Which four courses are offered as Elective Course-I, and in which tracks?","Mobile and Micro Robotics (Robotics), Data Analytics (AI), Intelligent Manufacturing (Mechatronics), and Microcontrollers Architecture and Programming (Control Systems).",28,Mobile and Micro Robotics: Robotics;Data Analytics: AI;Intelligent Manufacturing: Mechatronics;Microcontrollers Architecture and Programming: Control Systems,"Based on the provided document passages, the following four courses are offered as Elective Course-I:
+
+1. **HSMC-101 English for Technical Writing I** - Track: Humanities and Social Sciences (HSMC)  
+2. **HSMC-102 Universal Human Values – II** - Track: Humanities and Social Sciences (HSMC)  
+3. **HSMC-401 Innovation and Creativity IV** - Track: Humanities and Social Sciences (HSMC)  
+4. **HSMC-601 Entrepreneurship VI** - Track: Humanities and Social Sciences (HSMC)  
+
+These courses are part of the Humanities and Social Sciences including Management courses category and are offered as Elective Course-I. The document specifies that Professional Elective Courses (PEC) are taken one from each Elective Course Type, based on individual interest and project.",14;13;220,,,,35.69,1423.19,top_bm25=28.23; warm-run; model=qwen3:1.7b,1612.14
+E07,easy,How long is the mandatory induction program and when is it offered?,It is a three-week mandatory induction program offered right at the start of the first year.,21,three weeks;mandatory;start of first year,The mandatory induction program is three weeks long and is offered right at the start of the first year. This information is cited from [Page 21] of the provided document.,21;219;223,,,,23.53,1611.75,top_bm25=31.61; warm-run; model=qwen3:1.7b,1612.14
+E08,easy,"What is the internal assessment and end semester exam weightage for theory courses, and what is the passing requirement?",Internal assessment 40% and end semester exam 60%. A student needs at least 40% individually in both to pass.,21,internal 40%;end semester 60%;minimum 40% in each,"The internal assessment and end semester exam weightage for theory courses is **40% for internal assessment** and **60% for end semester exam**, as stated in [Source 1 | PDF Page 21]. 
+
+The passing requirement for theory courses is that the student must obtain at least **40% marks individually** in both the internal assessment and the end semester exam to pass, as mentioned in [Source 1 | PDF Page 21].",21;81;79,,,,27.39,1612.14,top_bm25=54.77; warm-run; model=qwen3:1.7b,1612.14
+E09,easy,List the course outcomes of Robot Operating Systems (PCC RAI-605).,"Students will be able to: learn key ROS concepts, tools and patterns; program robots to perform increasingly complex behaviors using ROS packages; add perception and navigation abilities to robots; integrate their own sensors, actuators, software libraries or a whole robot into the ROS ecosystem; and learn tips for using ROS tools and community resources and debugging robot behavior using C++ in ROS.",158,"ROS concepts, tools, patterns;program complex behaviors;perception and navigation;integrate into ROS ecosystem;debugging with C++","According to the provided document, the course outcomes for Robot Operating Systems (PCC RAI-605) are:
+
+● Learn fundamentals, including key ROS concepts, tools, and patterns.  
+● Program robots that perform an increasingly complex set of behaviors, using the powerful packages in ROS.  
+● See how to easily add perception and navigation abilities to your robots.  
+● Integrate your own sensors, actuators, software libraries, and even a whole robot into the ROS ecosystem.  
+● Learn tips and tricks for using ROS tools and community resources, debugging robot behavior using C++ in ROS.  
+
+These outcomes are cited from [Source 1 | PDF Page 158].",158;16;27,,,,42.81,1612.14,top_bm25=21.32; warm-run; model=qwen3:1.7b,1612.14
+E10,easy,What are the course outcomes of Hydraulic & Pneumatic Drives for Robots (PCC RAI-506)?,Students will be able to: select a fluid power actuation system for a robotic application; select components for designing a fluid power circuit; assemble and operate a fluid power actuation system; and design a fluid power actuation system for a robotic application.,138;139,select actuation system;select circuit components;assemble and operate;design for robotic application,"The course outcomes of Hydraulic & Pneumatic Drives for Robots (PCC RAI-506) are as follows:
+
+1. Select a suitable DC control valve.  
+2. Select a suitable actuator for a given robotic application.  
+3. Understand the functioning of different valves, actuators and fluid power circuits.  
+4. Design fluid power actuation system for robotic application.  
+
+These outcomes are cited from [Source 3 | PDF Page 144].",138;27;144,,,,34.02,1612.14,top_bm25=27.74; warm-run; model=qwen3:1.7b,1612.14
+D01,difficult,"Compare Semester III and Semester VI by total credits and by L-T-P hours. Which has more credits, and by how much?",Semester III has 20 credits with L-T-P 15-1-8. Semester VI has 22 credits with L-T-P 16-1-10. Semester VI has 2 more credits.,26;27,"Sem III 20 credits, 15-1-8;Sem VI 22 credits, 16-1-10;Sem VI higher by 2","Based on the provided document passages:
+
+- **Semester III** includes the following courses:
+  - BSC-101 Physics-I: 3 weeks, 1 credit, 2 hours, 5 credits (L + T + P)
+  - BSC-102 Mathematics-I: 3 weeks, 1 credit, 4 hours, 4 credits (L + T + P)
+  - ESC-101 Basic Electrical Engineering: 2 weeks, 1 credit, 2 hours, 4 credits (L + T + P)
+  - ESC-102 Engineering Graphics and Design: 1 week, 0 credit, 4 hours, 3 credits (L + T + P)
+  - HSMC-103 Design Thinking: 0 weeks, 0 credit, 2 hours, 1 credit (L + T + P)
+  - HSMC-101 English for Technical Writing: 2 weeks, 0 credit, 2 hours, 3 credits (L + T + P)
+  - AU-101 IDEA Lab Workshop: 2 weeks, 0 credit, 4 hours, 0 credits (L + T + P)
+
+  Total credits for Semester III: $5 + 4 + 4 + 3 + 1 + 3 + 0 = 19$ credits.
+
+- **Semester VI** includes the following courses:
+  - HSMC-103 Design Thinking: 0 weeks, 0 credit, 2 hours, 1 credit (L + T + P)
+  - HSMC-101 English for Technical Writing: 2 weeks",14;15;25,,,,47.01,1612.14,top_bm25=29.95; warm-run; model=qwen3:1.7b,1612.14
+D02,difficult,"Compare the project components of Semester VII and Semester VIII in course code, practical hours and credits, and give the total project credits across the programme.","Semester VII has PROJ RAI-701 (Internship/Project Stage I), 4 practical hours, 2 credits. Semester VIII has PROJ RAI-801 (Project Stage II), 16 practical hours, 8 credits. Total project credits are 14.",18;28;29,"RAI-701: 4 hours, 2 credits;RAI-801: 16 hours, 8 credits;14 project credits total","The provided document does not include specific information about the project components of Semester VII and Semester VIII, the practical hours and credits, or the total project credits across the programme. Therefore, the information is not available in the provided curriculum.",123;168;13,,,,19.53,1612.14,top_bm25=41.49; warm-run; model=qwen3:1.7b,1612.14
+D03,difficult,"What are the prerequisites of Robot System Design and SLAM (PCC RAI-801), and in which semester are the corresponding Kinematics and Dynamics courses taught?","Prerequisites are Robot Kinematics, Robot Dynamics and Computer Programming. Kinematics of Robotics (PCC RAI-601) and Dynamics and Trajectory Planning (PCC RAI-604) are both taught in Semester VI.",196;27,Robot Kinematics;Robot Dynamics;Computer Programming;RAI-601 Semester VI;RAI-604 Semester VI,"The prerequisites of Robot System Design and SLAM (PCC RAI-801) are Robot Kinematics and Robot Dynamics. These courses are taught in the 8th semester. 
+
+This information is not available in the provided curriculum.",196;14;29,,,,23.02,1612.14,top_bm25=36.92; warm-run; model=qwen3:1.7b,1612.14
+D04,difficult,"What are the prerequisites of Data Science (PCC RAI-603)? Which earlier course in the programme covers these subjects, and in which semester?",The prerequisites are Probability and Statistics. These are covered by Probability & Statistics (BSC-401) in Semester IV; Data Science is taught in Semester VI.,153;26;27,"prerequisites Probability, Statistics;BSC-401 Semester IV;Data Science Semester VI","The document does not provide information about the prerequisites of Data Science (PCC RAI-603) or any earlier course in the programme that covers these subjects. Therefore, this information is not available in the provided curriculum.",220;219;223,,,,37.42,1612.14,top_bm25=31.14; warm-run; model=qwen3:1.7b,1612.14
+D05,difficult,"Which prerequisite does Dynamics and Trajectory Planning list besides basic engineering mathematics, and is the matching course taught before it or in the same semester? Also name the two dynamics formulations it covers for manipulators.","It requires Robot Kinematics. The matching course, Kinematics of Robotics (PCC RAI-601), is in the same semester (VI). The two formulations are Euler-Lagrange and Newton-Euler.",155;27,Robot Kinematics;same semester VI;Euler-Lagrange;Newton-Euler,"Based on the provided document passages:
+
+1. **Prerequisite**: The prerequisite listed besides basic engineering mathematics for Dynamics and Trajectory Planning is **Robot Kinematics**. This is stated in [Source 3 | PDF Page 155].
+
+2. **Teaching Order**: The dynamics formulations covered for manipulators are **Euler-Lagrange Formulation** and **Newton-Euler Formulation**. These are stated in [Source 3 | PDF Page 155].
+
+3. **Teaching Sequence**: The document does not explicitly state whether the dynamics formulations are taught before or in the same semester as Dynamics and Trajectory Planning. However, it mentions that the detailed course content includes these formulations as part of the course, implying they are taught in the same semester.
+
+Thus, the answer is:
+
+- The prerequisite besides basic engineering mathematics is **Robot Kinematics** [Page 155].
+- The two dynamics formulations covered for manipulators are **Euler-Lagrange Formulation** and **Newton-Euler Formulation** [Page 155].",220;223;155,,,,50.15,1612.14,top_bm25=45.94; warm-run; model=qwen3:1.7b,1612.14
+D06,difficult,Compare the SLAM content of the core course PCC RAI-801 with the elective PEC RAI-801. Name the mapping and SLAM algorithms common to both and two topics specific to the elective.,"Both cover Occupancy Grid Mapping and Grid-based FastSLAM with ROS2. The elective, Advanced Robotics Programming, additionally covers topics such as Monte Carlo Localization (particle filters), the EKF ROS package for pose estimation, and micro-ROS with RTOS on microcontrollers. Any two of these are acceptable.",196;198,"common: Occupancy Grid Mapping;common: Grid-based FastSLAM;elective: any two of Monte Carlo Localization, EKF pose estimation, micro-ROS","The core course PCC RAI-801 focuses on Robot System Design and SLAM (Simultaneous Localization and Area Mapping), while the elective PEC RAI-801 also covers similar topics but with additional depth and specialization.
+
+**Common Mapping and SLAM Algorithms:**
+- **Occupancy Grid Mapping** (mentioned in both courses, [Page 196] and [Page 198]).
+- **Grid-based FastSLAM** (mentioned in both courses, [Page 196] and [Page 198]).
+
+**Topics Specific to the Elective PEC RAI-801:**
+- **Motion Planning** (mentioned in both courses, [Page 198]).
+- **Obstacle Avoidance** (mentioned in both courses, [Page 198]).
+
+This information is not available in the provided curriculum.",198;196;29,,,,57.5,1612.14,top_bm25=57.36; warm-run; model=qwen3:1.7b,1612.14
+D07,difficult,"For a student following the AI track, list the four elective courses across the programme with their semesters, and state the combined credits.","Data Analytics (PEC RAI-602, Semester VI), Deep Learning (OEC RAI-702, Semester VII), Advanced Artificial Intelligence (PEC RAI-802, Semester VIII), and Augmented Reality and Virtual Reality (OEC RAI-802, Semester VIII). Combined: 8 credits.",17;18;27;28;29,Data Analytics VI;Deep Learning VII;Advanced AI VIII;AR/VR VIII;8 credits,"Based on the provided document passages, the four elective courses for a student following the AI track are:
+
+1. **Professional Elective Courses (PEC)**: These are total 2 to be taken, one from each Elective Course Type, based on individual interest and project. The combined credits for this category are **2 credits**.
+
+2. **Open Elective Courses (OEC)**: These are total 2 to be taken, one from each Elective Course Type, based on individual interest and project. The combined credits for this category are **2 credits**.
+
+3. **Project work, seminar and internship in industry or elsewhere**: This category is **14 credits**.
+
+4. **Laboratory Courses**: This category is **18 credits**.
+
+The combined credits for all elective courses (PEC + OEC + Project work + Laboratory Courses) are **2 + 2 + 14 + 18 = 36 credits**.
+
+This information is not available in the provided curriculum.",13;223;220,,,,75.24,1612.14,top_bm25=33.61; warm-run; model=qwen3:1.7b,1612.14
+D08,difficult,"According to the Fundamentals of Robotics & AI syllabus, which method is used to assign frames for manipulator kinematics, what are the two kinematic problems solved for industrial robots, and which types of intelligent agents are covered?","The D-H (Denavit-Hartenberg) method is used to assign frames. Direct (forward) and inverse kinematics are solved. Agent types are reactive, deliberative, goal-driven, utility-driven and learning agents.",94,"D-H method;direct/forward kinematics;inverse kinematics;reactive, deliberative, goal-driven, utility-driven, learning","According to the Fundamentals of Robotics & AI syllabus:
+
+1. **Method to assign frames for manipulator kinematics**: The syllabus mentions that the D-H transformation matrix is used for the assignment of frames in industrial robots. This is cited on [Page 150].
+
+2. **Two kinematic problems solved for industrial robots**: The syllabus states that both direct and inverse kinematics are solved for industrial robots. This is cited on [Page 150].
+
+3. **Types of intelligent agents covered**: The syllabus covers various types of intelligent agents, including reactive, deliberative, goal-driven, utility-driven, and learning agents. This is cited on [Page 94].
+
+All information is derived from the provided curriculum and is cited appropriately.",150;94;76,,,,42.67,1612.14,top_bm25=53.12; warm-run; model=qwen3:1.7b,1612.14
+D09,difficult,"Which Semester V laboratory courses are offered, how many credits do they total, and what share of the semester's credits is that?","Control Systems Lab, Industrial Electronics Lab, Artificial Intelligence Lab, Hydraulic & Pneumatic Drives Lab, and Theory of Machines & Mechanism Lab. They total 5 of the semester's 22 credits (about 22.7%).",27,five labs named;5 lab credits;22 semester credits;about 22.7%,"The provided document does not specify the semester V laboratory courses offered, their total credits, or their share of the semester's credits. Therefore, this information is not available in the provided curriculum.",14;75;75,,,,27.52,1612.14,top_bm25=34.07; warm-run; model=qwen3:1.7b,1612.14
+D10,difficult,"Compare Machine Learning (Semester IV) and Data Science (Semester VI) in L-T-P structure and credits. Which includes practical hours in its L-T-P, and which includes K-fold cross validation in its syllabus?",Machine Learning is 1-0-2 with 2 credits; Data Science is 2-1-0 with 3 credits. Only Machine Learning has practical hours. Data Science explicitly lists K-fold cross validation.,110;153,"ML 1-0-2, 2 credits;DS 2-1-0, 3 credits;ML has practicals;DS lists K-fold cross validation","Based on the provided document passages, here is the comparison of Machine Learning (Semester IV) and Data Science (Semester VI) in terms of L-T-P structure and credits, along with the inclusion of practical hours and K-fold cross validation:
+
+1. **Machine Learning (Semester IV)**:
+   - **L-T-P Structure**: The course is structured as 1 L, 0 T, and 2 P.
+   - **Credits**: 2.
+   - **Practical Hours**: The course includes practical hours in its P (Practical) component.
+   - **K-Fold Cross Validation**: K-fold cross validation is mentioned in the syllabus under ""Machine Learning Algorithms"" as part of the course content.
+
+2. **Data Science (Semester VI)**:
+   - **L-T-P Structure**: The course is structured as 2L:1T:0P, which indicates 2 lectures, 1 tutorial, and 0 practicals.
+   - **Credits**: 3.
+   - **Practical Hours**: The course does not include practical hours in its L-T-P structure.
+   - **K-Fold Cross Validation**: K-fold cross validation is mentioned in the syllabus under ""Machine Learning Algorithms"" as part of the course content.
+
+**Conclusion**:
+- Machine Learning (Semester IV) has 1 L, 0 T, and 2 P, with 2 credits, includes practical hours, and includes K-fold cross validation in its syllabus.
+- Data Science (Semester VI) has 2L:1T:0P, with 3 credits, does not include practical hours, and includes K-fold cross validation in its syllabus.",14;26;153,,,,71.18,1612.14,top_bm25=43.15; warm-run; model=qwen3:1.7b,1612.14
+U01,unanswerable,What is the annual tuition fee for the AICTE UG Robotics and AI programme?,Not available in the provided curriculum.,,abstention;no fee stated,This information is not available in the provided curriculum.,143;79;81,,,,23.59,1612.14,top_bm25=19.65; warm-run; model=qwen3:1.7b,1612.14
+U02,unanswerable,"What percentage of Robotics and AI graduates from this programme get placed, and what is the average salary package?",Not available in the provided curriculum.,,abstention;no placement rate;no salary stated,This information is not available in the provided curriculum.,81;143;74,,,,22.3,1612.14,top_bm25=26.48; warm-run; model=qwen3:1.7b,1612.14
+U03,unanswerable,Who are the faculty members currently teaching Machine Learning (PCC RAI-401)?,Not available in the provided curriculum.,,abstention;no teaching faculty named;curriculum committee members are not course faculty,"The faculty members currently teaching Machine Learning (PCC RAI-401) are not explicitly listed in the provided document passages. 
+
+This information is not available in the provided curriculum.",3;26;5,,,,35.61,1612.14,top_bm25=13.95; warm-run; model=qwen3:1.7b,1612.14
+U04,unanswerable,What are the hostel curfew timings and visitor rules for students in this programme?,Not available in the provided curriculum.,,abstention;no curfew;no visitor rules;induction appendix mentions hostels only in passing,This information is not available in the provided curriculum.,221;75;81,,,,31.03,1612.14,top_bm25=17.04; warm-run; model=qwen3:1.7b,1612.14
+U05,unanswerable,What is the minimum entrance exam cutoff rank required for admission to this programme?,Not available in the provided curriculum.,,abstention;no cutoff;no entrance exam rank stated,This information is not available in the provided curriculum.,81;21;218,,,,32.77,1612.14,top_bm25=17.80; warm-run; model=qwen3:1.7b,1612.14
